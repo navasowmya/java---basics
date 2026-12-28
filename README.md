@@ -1,2 +1,2 @@
-# java---basics
-Core Java practice programs and topic - wisw theory notes from basics to OOPs
+# java - basics
+Core Java practice programs and topic - wise theory notes from basics to OOPs
